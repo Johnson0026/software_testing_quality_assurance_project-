@@ -1,0 +1,14 @@
+# Maven build output
+selenium-framework/target/
+
+# Node / Cypress dependencies
+cypress-automation/node_modules/
+
+# Temporary local Playground server log
+jmeter-tests/results/playground_server.log
+
+# macOS & IDE metadata
+.DS_Store
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "name": "wordpress-playground-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Cypress E2E automation for WordPress Playground CMS (STQA Deliverable 2)",
+  "scripts": {
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^14.0.0"
+  }
+}

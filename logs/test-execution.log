@@ -1,0 +1,432 @@
+2026-12-07 22:41:27.785 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Started: WordPress Playground Functional & Admin Tests ===
+2026-12-07 22:41:27.912 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Reports configured at /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-07 22:41:27.927 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:41:40.097 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:41:40.108 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testPlaygroundLaunchAndBoot - TC_WP_01: Verify WordPress Playground launches, boots WASM sandbox, and loads frontend site
+2026-12-07 22:41:40.114 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 1: Open WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:41:40.116 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:41:42.779 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:41:50.307 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:41:50.308 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 2: Verify outer Playground dock navigation bar is visible
+2026-12-07 22:41:50.405 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 3: Verify WordPress sandbox iframe source uses scoped wpsandbox origin
+2026-12-07 22:41:50.481 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed sandbox iframe src: https://wpsandbox.wordpress.net/scope:segd-tabh-iiui/index.php?playground-redirection-handler&next=https%3A%2F%2Fwpsandbox.wordpress.net%2Fscope%3Asegd-tabh-iiui%2Fhello-from-playground
+2026-12-07 22:41:50.482 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 4: Verify auto-login session as 'admin' in WordPress admin bar
+2026-12-07 22:41:50.559 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed admin bar greeting: Howdy, admin
+2026-12-07 22:41:50.559 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 5: Verify site title/content renders on frontend
+2026-12-07 22:41:50.742 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_01_Playground_Launch_20261207_224150.png
+2026-12-07 22:41:50.745 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testPlaygroundLaunchAndBoot
+2026-12-07 22:41:50.911 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:41:50.913 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:41:52.063 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:41:52.064 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testNavigateToWpAdminDashboard - TC_WP_02: Navigate to wp-admin Dashboard and verify administration interface
+2026-12-07 22:41:52.064 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 1: Open WordPress Playground frontend
+2026-12-07 22:41:52.064 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:41:53.427 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:42:05.015 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:42:05.017 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 2: Click site name link in WordPress toolbar to enter wp-admin
+2026-12-07 22:42:05.085 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Clicking WordPress Admin bar site link to enter wp-admin...
+2026-12-07 22:42:09.566 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 3: Verify dock URL path updated to /wp-admin/
+2026-12-07 22:42:10.041 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Observed dock URL path: /wp-admin/
+2026-12-07 22:42:10.041 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 4: Verify Dashboard heading is displayed
+2026-12-07 22:42:10.083 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 5: Verify core administration sidebar menus (Posts, Media, Pages, Appearance, Settings)
+2026-12-07 22:42:10.309 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_02_Admin_Dashboard_20261207_224210.png
+2026-12-07 22:42:10.312 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testNavigateToWpAdminDashboard
+2026-12-07 22:42:10.725 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:42:10.726 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:42:12.202 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:42:12.203 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndPublishNewPost - TC_WP_03: Create a new post in Gutenberg editor, publish it, and verify creation
+2026-12-07 22:42:12.205 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:42:12.206 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:42:13.651 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:42:24.670 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:42:24.676 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 2: Navigate to Posts -> Add Post
+2026-12-07 22:42:24.751 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Add Post
+2026-12-07 22:42:32.056 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-07 22:42:32.184 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-07 22:42:32.189 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 3: Enter post title and paragraph content inside editor-canvas iframe
+2026-12-07 22:42:32.779 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: STQA Automated Post 1796663532204
+2026-12-07 22:42:33.232 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-07 22:42:33.233 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 4: Publish the new post and verify published confirmation
+2026-12-07 22:42:33.289 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Publishing new post...
+2026-12-07 22:42:34.508 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post published confirmation visible.
+2026-12-07 22:42:34.555 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Publish confirmation header: STQA Automated Post 1796663532204↗ is now live.
+2026-12-07 22:42:34.622 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_Post_Published_20261207_224234.png
+2026-12-07 22:42:34.622 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 5: Navigate to All Posts (/wp-admin/edit.php) and verify post is listed
+2026-12-07 22:42:34.622 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-07 22:42:35.423 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_All_Posts_Verified_20261207_224235.png
+2026-12-07 22:42:35.424 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndPublishNewPost
+2026-12-07 22:42:47.686 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:42:47.690 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:42:48.804 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:42:48.804 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testEditExistingPost - TC_WP_04: Edit existing post 'Hello world!' and verify updated content
+2026-12-07 22:42:48.805 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:42:48.805 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:42:49.808 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:43:00.900 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:43:00.903 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 2: Open Posts -> All Posts and locate 'Hello world!'
+2026-12-07 22:43:00.942 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> All Posts
+2026-12-07 22:43:03.632 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 3: Open 'Hello world!' in Gutenberg editor
+2026-12-07 22:43:03.662 [main] INFO  com.stqa.wordpress.pages.PostsPage - Opening post 'Hello world!' for editing.
+2026-12-07 22:43:06.954 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-07 22:43:07.227 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-07 22:43:07.227 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 4: Modify post title and body content
+2026-12-07 22:43:08.518 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: Hello world! - Updated via STQA
+2026-12-07 22:43:13.111 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-07 22:43:13.113 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 5: Click Save/Update and verify 'Post updated.' snackbar
+2026-12-07 22:43:13.143 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Updating existing post...
+2026-12-07 22:43:13.771 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post update snackbar visible: Post updated.
+View Post↗
+2026-12-07 22:43:13.805 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Observed snackbar notice: Post updated.
+View Post↗
+2026-12-07 22:43:13.805 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 6: Return to All Posts and verify updated post title is saved
+2026-12-07 22:43:13.806 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-07 22:43:14.972 [main] ERROR com.stqa.wordpress.listeners.TestListener - <<< FAILED: testEditExistingPost | Reason: Updated post title should appear in All Posts table: Hello world! - Updated via STQA expected [true] but found [false]
+java.lang.AssertionError: Updated post title should appear in All Posts table: Hello world! - Updated via STQA expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.failNotEquals(Assert.java:1578) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.Assert.assertTrue(Assert.java:57) ~[testng-7.10.2.jar:7.10.2]
+	at com.stqa.wordpress.tests.TC04_EditPostTest.testEditExistingPost(TC04_EditPostTest.java:48) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) [testng-7.10.2.jar:7.10.2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.5.2.jar:3.5.2]
+2026-12-07 22:43:15.264 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/failures/testEditExistingPost_FAIL_20261207_224315.png
+2026-12-07 22:43:26.899 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:43:26.900 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:43:28.525 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:43:28.526 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndVerifyCategory - TC_WP_05: Create and verify a new post category in Posts -> Categories
+2026-12-07 22:43:28.527 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:43:28.528 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:43:29.879 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:43:40.345 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:43:40.347 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 2: Navigate to Posts -> Categories
+2026-12-07 22:43:40.369 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Categories
+2026-12-07 22:43:42.084 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 3: Create new category 'STQA Automation' with slug 'stqa-automation'
+2026-12-07 22:43:42.107 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Creating category [name=STQA Automation, slug=stqa-automation]
+2026-12-07 22:43:43.242 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Category 'STQA Automation' appeared in Categories table.
+2026-12-07 22:43:43.243 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 4: Verify new category appears in Categories table with expected slug and description
+2026-12-07 22:43:43.334 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Observed category row text: Select STQA Automation
+STQA Automation
+Automated category created during STQA testing.
+stqa-automation 0
+2026-12-07 22:43:43.399 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_05_Categories_Verified_20261207_224343.png
+2026-12-07 22:43:43.400 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndVerifyCategory
+2026-12-07 22:43:43.627 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:43:43.628 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:43:44.683 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:43:44.684 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testGeneralSettingsUpdateAndSandboxConstraints - TC_WP_06: Verify General Settings, sandbox URL locks, and update Site Title/Tagline
+2026-12-07 22:43:44.684 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:43:44.684 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:43:46.940 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:44:00.907 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:44:00.909 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 2: Navigate to Settings -> General
+2026-12-07 22:44:00.931 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Settings -> General
+2026-12-07 22:44:02.654 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 3: Verify Playground sandbox locks WordPress Address and Site Address fields
+2026-12-07 22:44:02.741 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 4: Update Site Title and Tagline and save settings
+2026-12-07 22:44:02.759 [main] INFO  com.stqa.wordpress.pages.GeneralSettingsPage - Updating General Settings [Site Title=STQA CMS Demo Site, Tagline=Automated Quality Assurance Testing]
+2026-12-07 22:44:03.557 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Observed notice: Settings saved.
+Dismiss this notice.
+2026-12-07 22:44:03.558 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 5: Verify updated Site Title and Tagline persist in form and admin toolbar
+2026-12-07 22:44:03.752 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_06_General_Settings_Verified_20261207_224403.png
+2026-12-07 22:44:03.754 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testGeneralSettingsUpdateAndSandboxConstraints
+2026-12-07 22:44:19.675 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:44:19.681 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Finished: WordPress Playground Functional & Admin Tests (Passed=5, Failed=1, Skipped=0) ===
+2026-12-07 22:44:19.865 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Report flushed to /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-07 22:44:39.357 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Started: WordPress Playground Functional & Admin Tests ===
+2026-12-07 22:44:39.429 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Reports configured at /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-07 22:44:39.441 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:44:42.007 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:44:42.010 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testPlaygroundLaunchAndBoot - TC_WP_01: Verify WordPress Playground launches, boots WASM sandbox, and loads frontend site
+2026-12-07 22:44:42.012 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 1: Open WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:44:42.013 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:44:44.451 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:44:53.490 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:44:53.491 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 2: Verify outer Playground dock navigation bar is visible
+2026-12-07 22:44:53.600 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 3: Verify WordPress sandbox iframe source uses scoped wpsandbox origin
+2026-12-07 22:44:53.684 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed sandbox iframe src: https://wpsandbox.wordpress.net/scope:avro-pgik-mvvt/index.php?playground-redirection-handler&next=https%3A%2F%2Fwpsandbox.wordpress.net%2Fscope%3Aavro-pgik-mvvt%2Fhello-from-playground
+2026-12-07 22:44:53.684 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 4: Verify auto-login session as 'admin' in WordPress admin bar
+2026-12-07 22:44:53.754 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed admin bar greeting: Howdy, admin
+2026-12-07 22:44:53.755 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 5: Verify site title/content renders on frontend
+2026-12-07 22:44:53.958 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_01_Playground_Launch_20261207_224453.png
+2026-12-07 22:44:53.963 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testPlaygroundLaunchAndBoot
+2026-12-07 22:44:54.148 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:44:54.150 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:44:55.611 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:44:55.612 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testNavigateToWpAdminDashboard - TC_WP_02: Navigate to wp-admin Dashboard and verify administration interface
+2026-12-07 22:44:55.612 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 1: Open WordPress Playground frontend
+2026-12-07 22:44:55.612 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-07 22:44:57.161 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:45:05.012 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:45:05.012 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 2: Click site name link in WordPress toolbar to enter wp-admin
+2026-12-07 22:45:05.047 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Clicking WordPress Admin bar site link to enter wp-admin...
+2026-12-07 22:45:08.977 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 3: Verify dock URL path updated to /wp-admin/
+2026-12-07 22:45:09.017 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Observed dock URL path: /wp-admin/
+2026-12-07 22:45:09.017 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 4: Verify Dashboard heading is displayed
+2026-12-07 22:45:09.055 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 5: Verify core administration sidebar menus (Posts, Media, Pages, Appearance, Settings)
+2026-12-07 22:45:09.221 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_02_Admin_Dashboard_20261207_224509.png
+2026-12-07 22:45:09.223 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testNavigateToWpAdminDashboard
+2026-12-07 22:45:09.471 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:45:09.472 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:45:10.580 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:45:10.580 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndPublishNewPost - TC_WP_03: Create a new post in Gutenberg editor, publish it, and verify creation
+2026-12-07 22:45:10.580 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:45:10.581 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:45:11.635 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:45:21.684 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:45:21.687 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 2: Navigate to Posts -> Add Post
+2026-12-07 22:45:21.716 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Add Post
+2026-12-07 22:45:24.703 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-07 22:45:24.881 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-07 22:45:24.881 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 3: Enter post title and paragraph content inside editor-canvas iframe
+2026-12-07 22:45:25.406 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: STQA Automated Post 1796663710580
+2026-12-07 22:45:25.792 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-07 22:45:25.793 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 4: Publish the new post and verify published confirmation
+2026-12-07 22:45:25.842 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Publishing new post...
+2026-12-07 22:45:27.053 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post published confirmation visible.
+2026-12-07 22:45:27.095 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Publish confirmation header: STQA Automated Post 1796663710580↗ is now live.
+2026-12-07 22:45:27.300 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_Post_Published_20261207_224527.png
+2026-12-07 22:45:27.301 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 5: Navigate to All Posts (/wp-admin/edit.php) and verify post is listed
+2026-12-07 22:45:27.302 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-07 22:45:28.163 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_All_Posts_Verified_20261207_224528.png
+2026-12-07 22:45:28.164 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndPublishNewPost
+2026-12-07 22:45:28.408 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:45:28.409 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:45:29.474 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:45:29.474 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testEditExistingPost - TC_WP_04: Edit existing post 'Hello world!' and verify updated content
+2026-12-07 22:45:29.474 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:45:29.474 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:45:30.385 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:45:40.282 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:45:40.283 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 2: Open Posts -> All Posts and locate 'Hello world!'
+2026-12-07 22:45:40.301 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> All Posts
+2026-12-07 22:45:41.226 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 3: Open 'Hello world!' in Gutenberg editor
+2026-12-07 22:45:41.263 [main] INFO  com.stqa.wordpress.pages.PostsPage - Opening post 'Hello world!' for editing.
+2026-12-07 22:45:45.767 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-07 22:45:45.900 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-07 22:45:45.900 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 4: Modify post title and body content
+2026-12-07 22:45:46.425 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: Hello world! Updated via STQA
+2026-12-07 22:45:50.960 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-07 22:45:50.960 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 5: Click Save/Update and verify 'Post updated.' snackbar
+2026-12-07 22:45:50.983 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Updating existing post...
+2026-12-07 22:45:51.585 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post update snackbar visible: Post updated.
+View Post↗
+2026-12-07 22:45:51.616 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Observed snackbar notice: Post updated.
+View Post↗
+2026-12-07 22:45:51.617 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 6: Return to All Posts and verify updated post title is saved
+2026-12-07 22:45:51.617 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-07 22:45:52.474 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_04_Edit_Post_Verified_20261207_224552.png
+2026-12-07 22:45:52.475 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testEditExistingPost
+2026-12-07 22:46:03.766 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:46:03.770 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:46:04.788 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:46:04.788 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndVerifyCategory - TC_WP_05: Create and verify a new post category in Posts -> Categories
+2026-12-07 22:46:04.788 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:46:04.789 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:46:05.761 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:46:14.840 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:46:14.842 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 2: Navigate to Posts -> Categories
+2026-12-07 22:46:14.893 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Categories
+2026-12-07 22:46:15.942 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 3: Create new category 'STQA Automation' with slug 'stqa-automation'
+2026-12-07 22:46:15.961 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Creating category [name=STQA Automation, slug=stqa-automation]
+2026-12-07 22:46:17.074 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Category 'STQA Automation' appeared in Categories table.
+2026-12-07 22:46:17.075 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 4: Verify new category appears in Categories table with expected slug and description
+2026-12-07 22:46:17.143 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Observed category row text: Select STQA Automation
+STQA Automation
+Automated category created during STQA testing.
+stqa-automation 0
+2026-12-07 22:46:17.229 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_05_Categories_Verified_20261207_224617.png
+2026-12-07 22:46:17.230 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndVerifyCategory
+2026-12-07 22:46:17.642 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:46:17.642 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-07 22:46:21.078 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-07 22:46:21.078 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testGeneralSettingsUpdateAndSandboxConstraints - TC_WP_06: Verify General Settings, sandbox URL locks, and update Site Title/Tagline
+2026-12-07 22:46:21.079 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-07 22:46:21.079 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-07 22:46:22.194 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-07 22:46:31.748 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-07 22:46:31.749 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 2: Navigate to Settings -> General
+2026-12-07 22:46:31.817 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Settings -> General
+2026-12-07 22:46:33.849 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 3: Verify Playground sandbox locks WordPress Address and Site Address fields
+2026-12-07 22:46:33.955 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 4: Update Site Title and Tagline and save settings
+2026-12-07 22:46:33.979 [main] INFO  com.stqa.wordpress.pages.GeneralSettingsPage - Updating General Settings [Site Title=STQA CMS Demo Site, Tagline=Automated Quality Assurance Testing]
+2026-12-07 22:46:34.918 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Observed notice: Settings saved.
+Dismiss this notice.
+2026-12-07 22:46:34.918 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 5: Verify updated Site Title and Tagline persist in form and admin toolbar
+2026-12-07 22:46:35.064 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_06_General_Settings_Verified_20261207_224634.png
+2026-12-07 22:46:35.065 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testGeneralSettingsUpdateAndSandboxConstraints
+2026-12-07 22:46:35.309 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-07 22:46:35.309 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Finished: WordPress Playground Functional & Admin Tests (Passed=6, Failed=0, Skipped=0) ===
+2026-12-07 22:46:35.455 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Report flushed to /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-09 17:58:44.091 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Started: WordPress Playground Functional & Admin Tests ===
+2026-12-09 17:58:44.231 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Reports configured at /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-09 17:58:44.247 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 17:58:56.940 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 17:58:56.953 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testPlaygroundLaunchAndBoot - TC_WP_01: Verify WordPress Playground launches, boots WASM sandbox, and loads frontend site
+2026-12-09 17:58:56.966 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 1: Open WordPress Playground URL: https://playground.wordpress.net/
+2026-12-09 17:58:56.967 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-09 17:58:59.966 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 17:59:08.499 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 17:59:08.502 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 2: Verify outer Playground dock navigation bar is visible
+2026-12-09 17:59:08.593 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 3: Verify WordPress sandbox iframe source uses scoped wpsandbox origin
+2026-12-09 17:59:08.662 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed sandbox iframe src: https://wpsandbox.wordpress.net/scope:epbu-ukfm-msgr/index.php?playground-redirection-handler&next=https%3A%2F%2Fwpsandbox.wordpress.net%2Fscope%3Aepbu-ukfm-msgr%2Fhello-from-playground
+2026-12-09 17:59:08.662 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 4: Verify auto-login session as 'admin' in WordPress admin bar
+2026-12-09 17:59:08.723 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Observed admin bar greeting: admin
+2026-12-09 17:59:08.723 [main] INFO  com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest - Step 5: Verify site title/content renders on frontend
+2026-12-09 17:59:09.053 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_01_Playground_Launch_20261209_175908.png
+2026-12-09 17:59:09.074 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testPlaygroundLaunchAndBoot
+2026-12-09 17:59:09.424 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 17:59:09.428 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 17:59:10.716 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 17:59:10.717 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testNavigateToWpAdminDashboard - TC_WP_02: Navigate to wp-admin Dashboard and verify administration interface
+2026-12-09 17:59:10.717 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 1: Open WordPress Playground frontend
+2026-12-09 17:59:10.717 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/
+2026-12-09 17:59:12.554 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 17:59:19.134 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 17:59:19.135 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 2: Click site name link in WordPress toolbar to enter wp-admin
+2026-12-09 17:59:19.161 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Clicking WordPress Admin bar site link to enter wp-admin...
+2026-12-09 17:59:21.796 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 3: Verify dock URL path updated to /wp-admin/
+2026-12-09 17:59:21.840 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Observed dock URL path: /wp-admin/
+2026-12-09 17:59:21.841 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 4: Verify Dashboard heading is displayed
+2026-12-09 17:59:21.893 [main] INFO  com.stqa.wordpress.tests.TC02_AdminNavigationTest - Step 5: Verify core administration sidebar menus (Posts, Media, Pages, Appearance, Settings)
+2026-12-09 17:59:22.094 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_02_Admin_Dashboard_20261209_175921.png
+2026-12-09 17:59:22.094 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testNavigateToWpAdminDashboard
+2026-12-09 17:59:22.405 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 17:59:22.407 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 17:59:23.797 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 17:59:23.798 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndPublishNewPost - TC_WP_03: Create a new post in Gutenberg editor, publish it, and verify creation
+2026-12-09 17:59:23.798 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-09 17:59:23.798 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-09 17:59:25.091 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 17:59:34.430 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 17:59:34.431 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 2: Navigate to Posts -> Add Post
+2026-12-09 17:59:34.450 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Add Post
+2026-12-09 17:59:36.782 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-09 17:59:37.299 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-09 17:59:37.299 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 3: Enter post title and paragraph content inside editor-canvas iframe
+2026-12-09 17:59:37.904 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: STQA Automated Post 1796819363798
+2026-12-09 17:59:38.231 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-09 17:59:38.231 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 4: Publish the new post and verify published confirmation
+2026-12-09 17:59:38.251 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Publishing new post...
+2026-12-09 17:59:39.433 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post published confirmation visible.
+2026-12-09 17:59:39.461 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Publish confirmation header: STQA Automated Post 1796819363798↗ is now live.
+2026-12-09 17:59:39.564 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_Post_Published_20261209_175939.png
+2026-12-09 17:59:39.564 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 5: Navigate to All Posts (/wp-admin/edit.php) and verify post is listed
+2026-12-09 17:59:39.564 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-09 17:59:40.410 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_All_Posts_Verified_20261209_175940.png
+2026-12-09 17:59:40.412 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndPublishNewPost
+2026-12-09 17:59:41.201 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 17:59:41.202 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 17:59:42.854 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 17:59:42.854 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testEditExistingPost - TC_WP_04: Edit existing post 'Hello world!' and verify updated content
+2026-12-09 17:59:42.855 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-09 17:59:42.855 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-09 17:59:44.163 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 17:59:54.109 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 17:59:54.115 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 2: Open Posts -> All Posts and locate 'Hello world!'
+2026-12-09 17:59:54.137 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> All Posts
+2026-12-09 17:59:55.950 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 3: Open 'Hello world!' in Gutenberg editor
+2026-12-09 17:59:55.985 [main] INFO  com.stqa.wordpress.pages.PostsPage - Opening post 'Hello world!' for editing.
+2026-12-09 18:00:02.664 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-09 18:00:03.291 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-09 18:00:03.291 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 4: Modify post title and body content
+2026-12-09 18:00:03.871 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: Hello world! Updated via STQA
+2026-12-09 18:00:08.549 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-09 18:00:08.550 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 5: Click Save/Update and verify 'Post updated.' snackbar
+2026-12-09 18:00:08.584 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Updating existing post...
+2026-12-09 18:00:09.413 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post update snackbar visible: Post updated.
+View Post↗
+2026-12-09 18:00:09.495 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Observed snackbar notice: Post updated.
+View Post↗
+2026-12-09 18:00:09.495 [main] INFO  com.stqa.wordpress.tests.TC04_EditPostTest - Step 6: Return to All Posts and verify updated post title is saved
+2026-12-09 18:00:09.495 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-09 18:00:14.489 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_04_Edit_Post_Verified_20261209_180014.png
+2026-12-09 18:00:14.498 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testEditExistingPost
+2026-12-09 18:00:17.547 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 18:00:17.550 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 18:00:18.737 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 18:00:18.737 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testCreateAndVerifyCategory - TC_WP_05: Create and verify a new post category in Posts -> Categories
+2026-12-09 18:00:18.739 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-09 18:00:18.739 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-09 18:00:19.650 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 18:00:29.574 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 18:00:29.583 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 2: Navigate to Posts -> Categories
+2026-12-09 18:00:29.648 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Categories
+2026-12-09 18:00:31.918 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 3: Create new category 'STQA Automation' with slug 'stqa-automation'
+2026-12-09 18:00:31.949 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Creating category [name=STQA Automation, slug=stqa-automation]
+2026-12-09 18:00:33.243 [main] INFO  com.stqa.wordpress.pages.CategoriesPage - Category 'STQA Automation' appeared in Categories table.
+2026-12-09 18:00:33.243 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Step 4: Verify new category appears in Categories table with expected slug and description
+2026-12-09 18:00:33.316 [main] INFO  com.stqa.wordpress.tests.TC05_ManageCategoriesTest - Observed category row text: Select STQA Automation
+STQA Automation
+Automated category created during STQA testing.
+stqa-automation 0
+2026-12-09 18:00:33.415 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_05_Categories_Verified_20261209_180033.png
+2026-12-09 18:00:33.416 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testCreateAndVerifyCategory
+2026-12-09 18:00:33.696 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 18:00:33.697 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=true, viewport=1440x900]
+2026-12-09 18:00:35.319 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-09 18:00:35.320 [main] INFO  com.stqa.wordpress.listeners.TestListener - >>> Starting Test: testGeneralSettingsUpdateAndSandboxConstraints - TC_WP_06: Verify General Settings, sandbox URL locks, and update Site Title/Tagline
+2026-12-09 18:00:35.320 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-09 18:00:35.320 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-09 18:00:36.622 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-09 18:00:45.697 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-09 18:00:45.699 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 2: Navigate to Settings -> General
+2026-12-09 18:00:45.721 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Settings -> General
+2026-12-09 18:00:51.854 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 3: Verify Playground sandbox locks WordPress Address and Site Address fields
+2026-12-09 18:00:51.945 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 4: Update Site Title and Tagline and save settings
+2026-12-09 18:00:51.962 [main] INFO  com.stqa.wordpress.pages.GeneralSettingsPage - Updating General Settings [Site Title=STQA CMS Demo Site, Tagline=Automated Quality Assurance Testing]
+2026-12-09 18:00:53.164 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Observed notice: Settings saved.
+Dismiss this notice.
+2026-12-09 18:00:53.166 [main] INFO  com.stqa.wordpress.tests.TC06_GeneralSettingsTest - Step 5: Verify updated Site Title and Tagline persist in form and admin toolbar
+2026-12-09 18:00:53.354 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_06_General_Settings_Verified_20261209_180053.png
+2026-12-09 18:00:53.354 [main] INFO  com.stqa.wordpress.listeners.TestListener - <<< PASSED: testGeneralSettingsUpdateAndSandboxConstraints
+2026-12-09 18:00:53.764 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.
+2026-12-09 18:00:53.764 [main] INFO  com.stqa.wordpress.listeners.TestListener - === Test Suite Finished: WordPress Playground Functional & Admin Tests (Passed=6, Failed=0, Skipped=0) ===
+2026-12-09 18:00:53.989 [main] INFO  com.stqa.wordpress.utils.ExtentReportManager - Extent Report flushed to /Users/johnson/Downloads/software testing and QA/selenium-framework/../reports/extent-reports/WordPress_Playground_ExtentReport.html
+2026-12-10 04:22:48.766 [main] INFO  com.stqa.wordpress.config.DriverManager - Initializing WebDriver [browser=chrome, headless=false, viewport=1440x900]
+2026-12-10 04:22:54.460 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver initialized successfully.
+2026-12-10 04:22:54.466 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 1: Boot WordPress Playground directly into wp-admin
+2026-12-10 04:22:54.467 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Opening WordPress Playground URL: https://playground.wordpress.net/?url=/wp-admin/
+2026-12-10 04:22:56.576 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Waiting for WordPress Playground WASM boot to complete (timeout=90s)...
+2026-12-10 04:23:07.228 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - WordPress Playground booted and inner WordPress iframe is ready.
+2026-12-10 04:23:07.231 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 2: Navigate to Posts -> Add Post
+2026-12-10 04:23:07.261 [main] INFO  com.stqa.wordpress.pages.DashboardPage - Opening Posts -> Add Post
+2026-12-10 04:23:14.404 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Dismissing Gutenberg Welcome Guide modal.
+2026-12-10 04:23:14.649 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Gutenberg Block Editor loaded successfully.
+2026-12-10 04:23:14.649 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 3: Enter post title and paragraph content inside editor-canvas iframe
+2026-12-10 04:23:15.130 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post title: STQA Automated Post 1796856774466
+2026-12-10 04:23:15.464 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Entered post body content.
+2026-12-10 04:23:15.466 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 4: Publish the new post and verify published confirmation
+2026-12-10 04:23:15.522 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Publishing new post...
+2026-12-10 04:23:16.704 [main] INFO  com.stqa.wordpress.pages.PostEditorPage - Post published confirmation visible.
+2026-12-10 04:23:16.736 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Publish confirmation header: STQA Automated Post 1796856774466↗ is now live.
+2026-12-10 04:23:16.982 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_Post_Published_20261210_042316.png
+2026-12-10 04:23:16.982 [main] INFO  com.stqa.wordpress.tests.TC03_CreatePostTest - Step 5: Navigate to All Posts (/wp-admin/edit.php) and verify post is listed
+2026-12-10 04:23:16.982 [main] INFO  com.stqa.wordpress.pages.PlaygroundShellPage - Navigating inside WordPress Playground via dock URL bar to: /wp-admin/edit.php
+2026-12-10 04:23:17.931 [main] INFO  com.stqa.wordpress.utils.ScreenshotUtils - Screenshot saved: /Users/johnson/Downloads/software testing and QA/selenium-framework/../screenshots/evidence/TC_WP_03_All_Posts_Verified_20261210_042317.png
+2026-12-10 04:23:26.490 [main] INFO  com.stqa.wordpress.config.DriverManager - WebDriver closed cleanly.

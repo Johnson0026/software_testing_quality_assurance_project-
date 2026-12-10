@@ -1,0 +1,82 @@
+pipeline {
+    agent any
+
+    tools {
+        maven 'Maven-3'
+        jdk 'JDK-17'
+    }
+
+    options {
+        timestamps()
+        buildDiscarder(logRotator(numToKeepStr: '10'))
+    }
+
+    environment {
+        HEADLESS = 'true'
+        BROWSER  = 'chrome'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                echo 'Checking out WordPress Playground STQA Automation repository...'
+                checkout scm
+            }
+        }
+
+        stage('Build & Compile') {
+            steps {
+                dir('selenium-framework') {
+                    echo 'Compiling Selenium POM framework with Maven...'
+                    sh 'mvn clean test-compile'
+                }
+            }
+        }
+
+        stage('Execute Selenium Tests') {
+            steps {
+                dir('selenium-framework') {
+                    echo "Running TestNG suite [browser=${env.BROWSER}, headless=${env.HEADLESS}]..."
+                    sh "mvn test -Dbrowser=${env.BROWSER} -Dheadless=${env.HEADLESS}"
+                }
+            }
+        }
+
+        stage('Execute Cypress E2E Test') {
+            steps {
+                dir('cypress-automation') {
+                    echo 'Installing Cypress dependencies and running E2E spec...'
+                    sh 'npm ci'
+                    sh 'npx cypress run'
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            echo 'Publishing TestNG JUnit-compatible XML results...'
+            junit allowEmptyResults: true, testResults: 'selenium-framework/target/surefire-reports/junitreports/*.xml'
+
+            echo 'Archiving Extent Reports, Screenshots, Logs, and Cypress artifacts...'
+            archiveArtifacts artifacts: 'reports/extent-reports/**, screenshots/**, logs/**, cypress-automation/cypress/screenshots/**', allowEmptyArchive: true
+
+            publishHTML(target: [
+                allowMissing         : true,
+                alwaysLinkToLastBuild: true,
+                keepAll              : true,
+                reportDir            : 'reports/extent-reports',
+                reportFiles          : 'WordPress_Playground_ExtentReport.html',
+                reportName           : 'Extent Test Execution Report'
+            ])
+        }
+
+        failure {
+            echo 'Pipeline failed! Check archived failure screenshots in screenshots/failures/ and logs/test-execution.log.'
+        }
+
+        success {
+            echo 'All automated test suites passed and reports have been archived.'
+        }
+    }
+}

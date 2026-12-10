@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WordPress Playground STQA Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.stqa.wordpress.listeners.TestListener"/>
+    </listeners>
+
+    <test name="WordPress Playground Functional &amp; Admin Tests">
+        <classes>
+            <class name="com.stqa.wordpress.tests.TC01_PlaygroundLaunchTest"/>
+            <class name="com.stqa.wordpress.tests.TC02_AdminNavigationTest"/>
+            <class name="com.stqa.wordpress.tests.TC03_CreatePostTest"/>
+            <class name="com.stqa.wordpress.tests.TC04_EditPostTest"/>
+            <class name="com.stqa.wordpress.tests.TC05_ManageCategoriesTest"/>
+            <class name="com.stqa.wordpress.tests.TC06_GeneralSettingsTest"/>
+        </classes>
+    </test>
+</suite>
